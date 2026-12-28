@@ -1,0 +1,20 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# EnergyPlus output
+*.audit
+*.bnd
+*.eio
+*.eso
+*.mdd
+*.mtd
+*.mtr
+*.rdd
+*.rvaudit
+*.shd
+*.sql

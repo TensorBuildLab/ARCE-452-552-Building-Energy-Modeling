@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use or adapt these course materials, please cite them as below."
+title: "Building Energy Modeling (ARCE 452/552)"
+abstract: >-
+  Course materials for physics-based, data-driven and grey-box building energy modeling with EnergyPlus,
+  OpenStudio and Python: slides, handouts, notebooks and example models.
+type: dataset
+authors:
+  - family-names: Zhang
+    given-names: Liang
+    affiliation: "Department of Civil and Architectural Engineering and Mechanics, University of Arizona"
+date-released: "2026-12-28"
+url: "https://github.com/TensorBuildLab/ARCE-452-552-Building-Energy-Modeling"
+license: CC-BY-NC-SA-4.0
+keywords:
+  - building energy modeling
+  - EnergyPlus
+  - OpenStudio
+  - data-driven modeling
+  - grey-box modeling
+  - architectural engineering
