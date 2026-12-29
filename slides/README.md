@@ -2,8 +2,7 @@
 
 | File | Topic |
 |---|---|
-| [Section 1a](Section-01a_Introduction.pdf) | Introduction: buildings, energy and the course |
-| [Section 1b](Section-01b_BEM-Types.pdf) | Physics-based, data-driven and grey-box models |
+| [Section 1](Section-01_Introduction-and-BEM-Types.pdf) | Class 1: buildings, energy and the course. Class 2, from slide 48: physics-based, data-driven and grey-box models |
 | [Section 2a](Section-02a_Heat-Balance-Method_Part-1.pdf) | Heat balance method: air heat balance and conduction transfer functions |
 | [Section 2b](Section-02b_Heat-Balance-Method_Part-2.pdf) | Heat balance method: outside and inside surfaces |
 | [Section 3](Section-03_Introduction-to-EnergyPlus.pdf) | Introduction to EnergyPlus: input, weather and output files |

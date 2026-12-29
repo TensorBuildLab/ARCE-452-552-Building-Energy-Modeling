@@ -28,7 +28,7 @@ To download everything at once, choose **Code → Download ZIP** at the top of t
 
 | Week | Topic | Slides | Assignments |
 |---|---|---|---|
-| 1 | Introduction to building energy modeling | [1a Introduction](slides/Section-01a_Introduction.pdf) · [1b Types of BEM](slides/Section-01b_BEM-Types.pdf) | [Homework 1](homework/Homework-1_Software-Installation.pdf) assigned |
+| 1 | Introduction to building energy modeling | [1 Introduction and types of BEM](slides/Section-01_Introduction-and-BEM-Types.pdf) | [Homework 1](homework/Homework-1_Software-Installation.pdf) assigned |
 | 2 | Heat balance method, Part I | [2a](slides/Section-02a_Heat-Balance-Method_Part-1.pdf) | |
 | 3 | Heat balance method, Part II | [2b](slides/Section-02b_Heat-Balance-Method_Part-2.pdf) | Homework 1 due · [Homework 2](homework/Homework-2_Heat-Balance.pdf) assigned |
 | 4 | Introduction to EnergyPlus | [3](slides/Section-03_Introduction-to-EnergyPlus.pdf) | [Project 1](projects/README.md#project-1-energyplus-model-of-iunit) assigned |
